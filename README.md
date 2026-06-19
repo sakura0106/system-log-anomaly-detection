@@ -113,3 +113,7 @@ The prediction script writes a submission-style CSV with the following fields:
 - `primary_end_idx`
 - `primary_anomaly_type`
 - `all_spans`
+
+## License
+
+This project is licensed under the MIT License.
