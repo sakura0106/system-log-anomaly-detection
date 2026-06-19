@@ -27,7 +27,12 @@ The implementation combines lightweight log feature engineering with a BiGRU-bas
 |   +-- predict.py         # inference with a trained checkpoint
 +-- src/log_anomaly_detection/
 |   +-- __init__.py
-|   +-- modeling.py        # features, dataset, model, training, scoring
+|   +-- constants.py       # labels, regex patterns, keyword dictionaries
+|   +-- preprocessing.py   # log normalization and feature extraction
+|   +-- dataset.py         # PyTorch dataset and batch collation
+|   +-- model.py           # BiGRU model definition
+|   +-- training.py        # training, scoring, decoding, submission writing
+|   +-- modeling.py        # compatibility exports
 +-- requirements.txt
 +-- README.md
 ```
